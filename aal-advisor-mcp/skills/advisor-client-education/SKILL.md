@@ -12,7 +12,7 @@ This skill turns the `aal-advisor` MCP tools into an actual advisor workflow: wh
 
 This plugin is per-seat billed — most tools require an active advisor seat (`Authorization: Bearer <seat key>`), and calling one without a seat returns a plain "this tool requires an active advisor seat" message rather than any content. A small set of onboarding tools work without a seat by design, so a prospective firm can try the plugin before signing up: `glossary.lookup`/`search`/`browse`, `reading.list`, `disclosures.get`, `advisor.registration_check`, `modules.get_content` (Investing Primer in full, every other module locked-preview), `facts.random`, `advisor.meeting_icebreaker`, and `advisor.gift_bundle`. `resources/read` on `aal://glossary` and `aal://disclosures` is also seat-free; `aal://toolkit-frameworks` is not. If an unauthenticated advisor asks for something outside this list, say plainly that it needs a seat and point to `/mcp/admin/signup` — don't imply the tool doesn't exist.
 
-## The tools available (via the `aal-advisor` MCP connector) — 32 total, all purpose-built for advisor use
+## The tools available (via the `aal-advisor` MCP connector) — all purpose-built for advisor use (the live list from `tools/list` is the source of truth and may include tools not described here)
 
 - `modules.get_content` — full content for a module, respecting the app's free/paid boundary (one free module in full; every other module capped at its first section(s)/quiz, remainder listed by title only). Accepts a module id OR a title/topic string directly — there is no separate routing tool.
 - `glossary.lookup` / `glossary.search` / `glossary.browse` — the 351-term glossary

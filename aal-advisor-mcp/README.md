@@ -34,7 +34,9 @@ claude plugin install alternative-asset-literacy-advisor@aal-plugins
 3. Issue yourself a seat from the same dashboard — this returns your seat key.
 4. `tools/list` works without a key so you can see the full catalog before signing up. Most `tools/call` requires the seat key — enter it when Claude Code asks for the optional seat key at install time, or add the `Authorization` header above for a manual setup — a small set of onboarding tools work without it (see below).
 
-## What's included — 32 tools
+## What's included
+
+The live tool list (`tools/list` on the endpoint, which needs no key) is the source of truth and changes as tools are added. Beyond the items below it includes due-diligence and fee-load worksheets, supervision and compliance-session tools for the advisor's own practice, a UK financial-promotion check, art market tools and a venture-capital firm directory.
 
 - **9 deep-dive tracks**, each grounded in cited primary/institutional research: DeFi, ESG & Climate, Art, Behavioral Economics, Gender Lens Investing (advisor-practice angle), Gross Domestic Regeneration (an emerging, explicitly-caveated "beyond GDP" model), Venture Capital & Private Equity, Tokenized Real-World Assets, and PE/VC Secondaries & Continuation Funds. Requires an active seat.
 - **Calculators, not templated text**: a regime-switching retirement Monte Carlo estimator (deliberately not built around the "4% rule" — runs multiple forward-looking market scenarios by default) and an illiquidity stress-test / commitment-pacing model (Takahashi-Alexander framework). Requires an active seat.
@@ -51,6 +53,7 @@ A small set of onboarding tools work without a key, so a prospective firm can tr
 - The Investing Primer module in full, and a locked preview (first section, first quiz) of the other 8 (`modules.get_content`).
 - A sourced statistic (`facts.random`), a ready-to-use meeting opener (`advisor.meeting_icebreaker`), and a client gift bundle (`advisor.gift_bundle`).
 - Legal disclosure text (`disclosures.get`).
+- A guide to the venture-capital firm directory (`vc_firms.guide`).
 
 ## Compliance posture
 

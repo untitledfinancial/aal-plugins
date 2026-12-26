@@ -8,7 +8,9 @@ version: 0.2.0
 
 This skill describes how to use the `aal-retail` MCP tools for a self-directed learning session and how to present free previews and full content accurately.
 
-## Tools (23)
+## Tools
+
+The live list from `tools/list` is the source of truth and may include tools not described here.
 
 **Free, no account needed**
 - `glossary.lookup`, `glossary.search`, `glossary.browse` — the 351-term glossary.

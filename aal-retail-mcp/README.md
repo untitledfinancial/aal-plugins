@@ -29,7 +29,9 @@ claude plugin install aal-retail-mcp@aal-plugins
 
 No signup required to start — every tool works immediately with locked previews (titles, key takeaways, free-tier content). For full content, sign up at `https://alternativeassetliteracy.com/mcp/retail/signup` and enter the returned key when Claude Code asks for the optional subscription key at install time (for a manual setup, add it as the `Authorization` header shown above). Leaving it empty keeps the free previews.
 
-## What's included — 23 tools
+## What's included
+
+The live tool list (`tools/list` on the endpoint) is the source of truth and changes as tools are added. Beyond the items below it includes ESG data tools, wine and whisky market and climate-risk models, a venture-capital firm directory and a climate real-world-assets track.
 
 - **Deep-dive tracks** grounded in cited primary and institutional research: Venture Capital & Private Equity, PE/VC Secondaries & Continuation Funds, Tokenized Real-World Assets, Gender Lens Investing, and Gross Domestic Regeneration (an emerging, explicitly caveated "beyond GDP" model). Locked to lesson titles and key takeaways without a subscription.
 - **Two calculators**: a retirement Monte Carlo estimator (not built around the "4% rule"; it reports several named forward-looking scenarios) and an illiquidity stress-test / commitment-pacing model (Takahashi-Alexander framework). A free preview of each runs one scenario; the full multi-scenario comparison needs a subscription.
